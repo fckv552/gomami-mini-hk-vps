@@ -1,0 +1,1 @@
+# gomami-mini-hk-vps
